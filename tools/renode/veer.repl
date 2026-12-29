@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+
 mem: Memory.MappedMemory @sysbus 0x80000000
     size: 0x10000000
 
@@ -6,6 +8,10 @@ htif_mem: Memory.MappedMemory @sysbus 0xD0580000
 
 cpu: CPU.VeeR_EL2 @ sysbus
     hartId: 0
+    pmpEntryCount: 16
+
+pic: IRQControllers.VeeR_EL2_PIC @ sysbus
+    cpu: cpu
 
 dhry_mem: Memory.MappedMemory @sysbus 0xF0040000
     size: 0x10000

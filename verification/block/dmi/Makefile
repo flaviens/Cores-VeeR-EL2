@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+
 null  :=
 space := $(null) #
 comma := ,
@@ -9,6 +11,7 @@ TEST_FILES   = $(sort $(wildcard test_*.py))
 
 MODULE      ?= $(subst $(space),$(comma),$(subst .py,,$(TEST_FILES)))
 TOPLEVEL     = dmi_test_wrapper
+CM_FILE      = cm.cfg
 
 VERILOG_SOURCES  = \
     $(TEST_DIR)/dmi_test_wrapper.sv \

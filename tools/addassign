@@ -1,4 +1,5 @@
 #!/usr/bin/perl
+# SPDX-License-Identifier: Apache-2.0
 
 use Getopt::Long;
 
@@ -33,7 +34,7 @@ foreach $line (@in) {
     }
 
     if ($line=~/([^=]+)=\s*\(\s*\);/) {
-        printf("assign ${prefix}$1 = 1'b0;\n");
+        printf("assign ${prefix}$1 = 1'b1;\n");
         next;
     }
 

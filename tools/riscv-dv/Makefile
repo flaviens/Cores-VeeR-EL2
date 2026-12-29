@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
+
+SHELL           = /bin/bash -o pipefail
+
 GCC_PREFIX     ?= riscv64-unknown-elf
 
 RISCV_DV_PATH   = $(RV_ROOT)/third_party/riscv-dv
@@ -7,6 +11,7 @@ RISCV_DV_TEST  ?= riscv_arithmetic_basic_test
 RISCV_DV_SEED  ?= 999
 RISCV_DV_ITER  ?= 1
 RISCV_DV_BATCH ?= 1
+RISCV_DV_PRIV  ?= m
 
 export RISCV_GCC ?=     $(GCC_PREFIX)-gcc
 export RISCV_OBJCOPY ?= $(GCC_PREFIX)-objcopy
@@ -42,19 +47,24 @@ else ifneq ("$(COVERAGE)", "")
 endif
 
 VERILATOR       = verilator
-VERILATOR_CFLAGS= "-std=c++14"
+VERILATOR_CFLAGS= "-std=c++14 -I$(RV_ROOT)/testbench/jtagdpi -I$(RV_ROOT)/testbench/tcp_server"
 VERILATOR_INC   = -I$(WORK_DIR) -I$(RV_ROOT)/testbench
-VERILATOR_EXE   = $(RV_ROOT)/testbench/test_tb_top.cpp
+# tb_top drives its own clock/reset and reads plusargs, so Verilator
+# generates main() (--main); only the DPI C sources are added.
+VERILATOR_EXE   = $(RV_ROOT)/testbench/jtagdpi/jtagdpi.c $(RV_ROOT)/testbench/tcp_server/tcp_server.c
 # Set `TB_SILENT_FAIL` as generated instruction sequences may cause TB errors
 # Errors are to be reported when execution flows discrepancy is encountered
 VERILATOR_EXTRA_DEFS = +define+TB_SILENT_FAIL
 
+# el2_def.sv (el2_pkg) must come before tb_top.sv, which imports it.
 HDL_FILES = $(WORK_DIR)/common_defines.vh \
+            $(RV_ROOT)/design/include/el2_def.sv \
             $(WORK_DIR)/el2_pdef.vh \
+            $(RV_ROOT)/testbench/tb_top_if.sv \
             $(RV_ROOT)/testbench/tb_top_pkg.sv \
             $(RV_ROOT)/testbench/tb_top.sv \
             $(RV_ROOT)/testbench/ahb_sif.sv \
-            $(RV_ROOT)/design/include/el2_def.sv
+            $(RV_ROOT)/testbench/axi_sif.sv
 
 # Determine verilator version if possible. Set the flag accordingly. Since
 # version v5.006 -Wno-IMPLICIT was renamed to -Wno-IMPLICITSTATIC
@@ -75,7 +85,7 @@ ifeq ($(findstring u, $(RISCV_DV_PRIV)), u)
 endif
 
 RISCV_DV_SIM_ARGS= \
-    --priv m${RISCV_DV_PRIV}
+    --priv ${RISCV_DV_PRIV}
 
 # Append Renode-specific options
 ifeq ("$(RISCV_DV_ISS)", "renode")
@@ -121,7 +131,7 @@ $(WORK_DIR)/defines.h: | $(WORK_DIR)
 $(WORK_DIR)/verilator/Vtb_top.mk: $(WORK_DIR)/defines.h
 	$(VERILATOR) --cc -CFLAGS $(VERILATOR_CFLAGS) $(VERILATOR_INC) $(VERILATOR_EXTRA_DEFS)\
         $(HDL_FILES) -f $(RV_ROOT)/testbench/flist --top-module tb_top \
-		-exe $(VERILATOR_EXE) -Wno-WIDTH -Wno-UNOPTFLAT $(VERILATOR_NOIMPLICIT) --autoflush \
+		--main -exe $(VERILATOR_EXE) -Wno-WIDTH -Wno-UNOPTFLAT $(VERILATOR_NOIMPLICIT) --autoflush \
 		--timing $(VERILATOR_COVERAGE) -fno-table -Wno-LATCH\
 		-Mdir $(WORK_DIR)/verilator
 
@@ -148,6 +158,10 @@ $(TEST_DIR)/iss_sim.log: $(TEST_DIR)/compile.log | $(TEST_DIR)
 	# Compile, simulate
 	PYTHONPATH=$(RISCV_DV_PATH)/pygen python3 $(RISCV_DV_PATH)/run.py $(RISCV_DV_ARGS) $(RISCV_DV_SIM_ARGS) \
     --steps iss_sim 2>&1 | tee $@
+	if grep -q ERROR $(TEST_DIR)/iss_sim.log; then \
+		echo "ISS simulation failed"; \
+		exit 1; \
+	fi
 
 # Tests are built by `run.py` script, they shouldn't be constructed by this Makefile directly
 %.o:
@@ -166,9 +180,8 @@ $(SIM_DIR)/%.log: $(TEST_DIR)/asm_test/%.hex $(TEST_DIR)/asm_test/%.sym $(WORK_D
 	mkdir -p $(basename $@)
 	cp $< $(basename $@)/program.hex
 	cp $(basename $<).sym $(basename $@)/program.sym
-	cd $(basename $@) && $(abspath $(WORK_DIR)/verilator/Vtb_top) --symbols program.sym --mailbox-sym tohost
+	cd $(basename $@) && $(abspath $(WORK_DIR)/verilator/Vtb_top) +symbols=program.sym +mailbox_sym=tohost
 	mv $(basename $@)/exec.log $@
-	if [ -f "$(basename $@)/coverage.dat" ]; then mv $(basename $@)/coverage.dat $(basename $@)-coverage.dat; fi
 
 # Log conversion rules
 $(TEST_DIR)/spike_sim/%.csv: $(TEST_DIR)/spike_sim/%.log
@@ -187,15 +200,6 @@ $(TEST_DIR)/comp_%.log: $(TEST_DIR)/$(RISCV_DV_ISS)_sim/%.csv $(SIM_DIR)/%.csv
 		--csv_file_1 $(word 1, $^) --csv_name_1 ISS --csv_file_2 $(word 2, $^) --csv_name_2 HDL \
 		--in_order_mode 1 --log $@ --verbose 10 --mismatch_print_limit 20
 	cat $@
-
-# Coverage data aggregation
-$(WORK_DIR)/coverage.dat:
-	FILES=`find $(SIM_DIR)/ -name "*coverage.dat"`; \
-	if [ "$${FILES}" != "" ]; then \
-		verilator_coverage -write $@ $${FILES}; \
-	else \
-		touch $@ ; \
-	fi
 
 %.sv: %.py
 	./$< $(RISCV_DV_PATH) $(RV_ROOT) > $@
@@ -217,8 +221,6 @@ run:
 	find $(TEST_DIR)/$(RISCV_DV_ISS)_sim -name "*.log" | sed 's|sim/|sim/../comp_|g' | xargs realpath --relative-to=$(PWD) | xargs $(MAKE) -f $(MAKEFILE)
 	# Check for errors
 	for F in $(TEST_DIR)/comp_*.log; do grep "\[PASSED\]" $$F; if [ $$? -ne 0 ]; then exit 255; fi; done
-	# Aggregate coverage data
-	$(MAKE) $(WORK_DIR)/coverage.dat
 
 clean:
 	rm -rf $(TEST_DIR)

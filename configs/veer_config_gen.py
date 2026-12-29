@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Antmicro <www.antmicro.com>
+
 from fusesoc.capi2.generator import Generator
 import os
 import subprocess
@@ -17,7 +20,7 @@ class VeerConfigGenerator(Generator):
             {"el2_param.vh" : {
                 "is_include_file" : True,
                 "file_type" : "systemVerilogSource"}},
-            {"pic_map_auto.h" : {
+            {"pic_map_auto.svh" : {
                 "is_include_file" : True,
                 "file_type" : "systemVerilogSource"}}]
 
