@@ -502,15 +502,16 @@ import el2_pkg::*;
          (.din(1'b1), .dout(dccm_wr_rdbk_pend_ff),
           .en(dccm_wr_rdbk_arm), .clear(dccm_wr_rdbk_resolve), .clk(clk), .*);
 
-      // Register the store address in the cycle where dccm_wr_rdbk_arm goes high.
+      // Register the store address in the cycle where dccm_wr_rdbk_arm goes high and hold it until the window
+      // resolves, which can take many cycles. So clk_override must not enable this flop or the data flop below.
       rvdffe #(pt.DCCM_BITS) dccm_wr_rdbk_addr_ffi
          (.din(stbuf_addr_any[pt.DCCM_BITS-1:0]), .dout(dccm_wr_rdbk_addr_ff[pt.DCCM_BITS-1:0]),
-          .en(dccm_wr_rdbk_arm | clk_override), .clk(clk), .*);
+          .en(dccm_wr_rdbk_arm), .clk(clk), .*);
 
       // Register the store data in the cycle where dccm_wr_rdbk_arm goes high.
       rvdffe #(pt.DCCM_FDATA_WIDTH) dccm_wr_rdbk_data_ffi
          (.din(dccm_wr_data_lo[pt.DCCM_FDATA_WIDTH-1:0]), .dout(dccm_wr_rdbk_data_ff[pt.DCCM_FDATA_WIDTH-1:0]),
-          .en(dccm_wr_rdbk_arm | clk_override), .clk(clk), .*);
+          .en(dccm_wr_rdbk_arm), .clk(clk), .*);
 
       // The read-back is active exactly one cycle after it resolved (steal or snoop).
       rvdff #(1) dccm_wr_rdbk_active_ffi

@@ -37,6 +37,9 @@
  *    does not falsely resolve `dccm_wr_rdbk_pend_ff` via snoop (`snoop_lo == 0`), and that
  *    the older committed store still completes its readback check via `dccm_wr_rdbk_issue`
  *    (both clean and fault-injected via `0xB0`).
+ * 7. Phase 7: Deferred Check With Clock Gating Override - Two stores followed by loads that
+ *    keep the read port busy while `mcgc.lsu` is set. Verifies that the deferred check still
+ *    belongs to the first store: no error for clean stores, one error for a skipped write.
  */
 
 #include <stdbool.h>
@@ -48,6 +51,9 @@ extern volatile uint32_t tohost;
 
 #define MFDC_CSR 0x7f9
 #define MFDC_DCCM_WR_READBACK_DISABLE_MASK (1u << 7) /* bit 7, "dwrd" */
+
+#define MCGC_CSR 0x7f8
+#define MCGC_LSU_CLK_OVERRIDE_MASK (1u << 4) /* bit 4, "lsu" */
 
 #define TEST_PASSED 0xff
 #define TEST_FAILED 0x01
@@ -941,6 +947,73 @@ static void test_phase6_flushed_snoop(void) {
 }
 
 /**
+ * Phase 7: Deferred Check With the LSU Clock Gating Override (`mcgc.lsu`)
+ *
+ * The loads defer the check of the first store while the second store waits at the head of
+ * the store buffer. The second store of a faulted round writes the value that is already in
+ * memory, so only the check of the first store can find the skipped write.
+ */
+static void test_phase7_clk_override(void) {
+  printf("Starting Phase 7: Deferred Check With Clock Gating Override (mcgc.lsu)...\n");
+
+  volatile uint32_t *first_ptr = (volatile uint32_t *)(DCCM_TEST_BASE + 0x500u);
+  const uint32_t pattern = 0x5ca1ab1eu;
+  const uint32_t override_mask = MCGC_LSU_CLK_OVERRIDE_MASK;
+
+  __asm__ volatile("csrs %0, %1" : : "i"(MCGC_CSR), "r"(override_mask) : );
+  tb_reset_rdbk_counters();
+
+  for (uint32_t round = 0; round < 8u; round++) {
+    const bool fault = (round & 1u) != 0u;
+    first_ptr[0] = 0u;
+    first_ptr[1] = 0u;
+    first_ptr[4] = fault ? pattern : 0u;
+    __asm__ volatile("fence rw, rw" ::: "memory");
+
+    uint32_t pulses_before = get_error_pulse_count();
+    if (fault) {
+      arm_write_skip();
+    }
+
+    uint32_t dummy = 0;
+    __asm__ volatile(
+        ".balign 64\n\t"
+        "sw   %[val], 0(%[addr])\n\t"
+        "sw   %[val], 16(%[addr])\n\t"
+        ".rept 8\n\t"
+        "lw   %[dum], 4(%[addr])\n\t"
+        ".endr\n\t"
+        "fence rw, rw\n\t"
+        : [dum] "=&r"(dummy)
+        : [val] "r"(pattern), [addr] "r"(first_ptr)
+        : "memory");
+
+    uint32_t pulses = get_error_pulse_count() - pulses_before;
+    uint32_t dmi_status = dmi_read(DMI_REG_DCCM_STATUS);
+    uint32_t fault_status = 0x80000000u | ((uint32_t)first_ptr & DCCM_ADDR_MASK);
+    if (pulses != (fault ? 1u : 0u) ||
+        (fault ? dmi_status != fault_status : (dmi_status >> 31) != 0u)) {
+      printf("Phase 7 FAILED: round %u, fault=%d: pulses=%u, dmi48=0x%08x\n",
+             round, fault, pulses, dmi_status);
+      report_failure();
+    }
+    if (fault) {
+      dmi_write_w1c(DMI_REG_DCCM_STATUS);
+    }
+  }
+
+  uint32_t defer_cnt = tb_get_rdbk_counter(RDBK_CNT_DEFER);
+  if (defer_cnt < 8u) {
+    printf("Phase 7 FAILED: Expected defer >= 8, got %u!\n", defer_cnt);
+    report_failure();
+  }
+
+  __asm__ volatile("csrc %0, %1" : : "i"(MCGC_CSR), "r"(override_mask) : );
+  printf("Phase 7 Passed: Deferred check held under clock gating override (defer=%u).\n\n",
+         defer_cnt);
+}
+
+/**
  * Unexpected trap handler.
  */
 void trap_handler(void) {
@@ -969,9 +1042,10 @@ int main(void) {
   test_phase4_stbuf_full_backpressure();
   test_phase5_runtime_disable();
   test_phase6_flushed_snoop();
+  test_phase7_clk_override();
 
   printf("===============================================================\n");
-  printf("SUCCESS: All 6 Issue #512 & #572 Hazard & Pipeline Phases Passed!\n");
+  printf("SUCCESS: All 7 Issue #512 & #572 Hazard & Pipeline Phases Passed!\n");
   printf("===============================================================\n");
 
   return 0;
