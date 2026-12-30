@@ -179,6 +179,7 @@ import el2_pkg::*;
    output logic ifu_i0_pc4,           // Instruction 0 is 4 byte. From Aligner to Decode
 
    output logic ifu_miss_state_idle,   // There is no outstanding miss. Cache miss state is idle.
+   output logic ifu_fetch_active,      // The fetch buffers are not full. More fetches follow.
 
    output el2_br_pkt_t i0_brp,           // Instruction 0 branch packet. From Aligner to Decode
    output logic [pt.BTB_ADDR_HI:pt.BTB_ADDR_LO] ifu_i0_bp_index, // BP index

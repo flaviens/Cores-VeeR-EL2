@@ -731,6 +731,7 @@ import el2_pkg::*;
    logic         dec_i0_branch_d;
 
    logic         ifu_miss_state_idle;
+   logic         ifu_fetch_active;
    logic         dec_tlu_flush_noredir_r;
    logic         dec_tlu_flush_leak_one_r;
    logic         dec_tlu_flush_err_r;
@@ -1024,7 +1025,10 @@ import el2_pkg::*;
 
    logic        dec_tlu_core_empty;
 
-   assign pause_state = dec_pause_state_cg & ~(dma_active | lsu_active) & dec_tlu_core_empty;
+   // A core that resumes from a halt during a pause starts to fetch again. Its clock runs until
+   // the fetch buffers are full.
+   assign pause_state = dec_pause_state_cg & ~(dma_active | lsu_active | ifu_fetch_active) &
+                        dec_tlu_core_empty;
 
    assign halt_state = o_cpu_halt_status & ~(dma_active | lsu_active);
 

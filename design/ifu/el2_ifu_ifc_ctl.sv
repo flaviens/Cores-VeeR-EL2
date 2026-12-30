@@ -66,6 +66,8 @@ import el2_pkg::*;
 
    output logic  ifu_pmu_fetch_stall, // pmu event measuring fetch stall
 
+   output logic  ifu_fetch_active, // the fetch buffers are not full, more fetches follow
+
    output logic                       ifc_fetch_uncacheable_bf,      // The fetch request is uncacheable space. BF stage
    output logic                      ifc_fetch_req_bf,              // Fetch request. Comes with the address.  BF stage
    output logic                       ifc_fetch_req_bf_raw,          // Fetch request without some qualifications. Used for clock-gating. BF stage
@@ -222,6 +224,9 @@ end
                 (ifc_fetch_req_bf_raw &
                 ( (fb_full_f & ~(ifu_fb_consume2 | ifu_fb_consume1 | exu_flush_final)) |
                   dma_stall));
+
+   // In IDLE and with full buffers, the unit issues no fetch.
+   assign ifu_fetch_active = ifc_fetch_req_bf_raw & ~fb_full_f;
 
 
 
