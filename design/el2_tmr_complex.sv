@@ -1125,17 +1125,31 @@ module el2_tmr_complex
   );
   assign lsu_idle_any_int = el2_mubi_pkg::el2_mubi_t'(lsu_idle_any_mubi_voted);
 
+  // The recovery FSM waits until each core has either acknowledged the halt or
+  // is marked as faulty.
+  el2_mubi_pkg::el2_mubi_t core_halted[3];
+  el2_mubi_pkg::el2_mubi_t cores_halted;
+
+  for (genvar i = 0; i < 3; i++) begin : g_core_halted
+    assign core_halted[i] = mubi_or(mubi_from_bool(mpc_debug_halt_ack_veer[i]),
+                                    mubi_invalid_to_true(tmr_core_fault[i]));
+  end
+  assign cores_halted = mubi_and3(core_halted[0], core_halted[1], core_halted[2]);
+
   el2_mubi_pkg::el2_mubi_t fsm_external_flag;
 
   // DMA is let through while the LSU is busy so that in-flight core accesses
-  // can drain, but once the LSU has been seen idle during a fault the inhibit
-  // is latched until the fault is cleared. Without the latch the inhibit would
-  // drop in RESET_CPU, where output gating forces lsu_idle_any_veer to 0.
+  // can drain. A running core can become busy again, so the inhibit is latched
+  // only once the cores are halted. It then holds until the fault is cleared.
+  // Without the latch the inhibit would drop in RESET_CPU, where output gating
+  // forces lsu_idle_any_veer to 0.
   el2_mubi_pkg::el2_mubi_t dma_inhibit_q;
   el2_mubi_pkg::el2_mubi_t dma_inhibit_next;
 
-  assign dma_axi_inhibit   = mubi_and(fsm_external_flag, mubi_or(dma_inhibit_q, lsu_idle_any_int));
-  assign dma_inhibit_next  = mubi_check_true(tmr_fault_clr) ? El2MuBiFalse : dma_axi_inhibit;
+  assign dma_axi_inhibit   = mubi_and(fsm_external_flag,
+                                      mubi_or3(dma_inhibit_q, cores_halted, lsu_idle_any_int));
+  assign dma_inhibit_next  = mubi_check_true(tmr_fault_clr) ? El2MuBiFalse :
+                             mubi_and(fsm_external_flag, mubi_or(dma_inhibit_q, cores_halted));
   el2_tmr_mubidff dma_inhibit_dff (.*, .din(dma_inhibit_next), .dout(dma_inhibit_q));
 
   //-------------------------------------------------------------------
