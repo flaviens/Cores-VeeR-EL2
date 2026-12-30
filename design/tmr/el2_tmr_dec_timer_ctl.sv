@@ -688,6 +688,7 @@ import el2_mubi_pkg::*;
 
     el2_tmr_fault_storage storage (
       .*,
+      .clk      (gclk),
       .fault_i  (fault_any),
       .fault_o  (dec_timer_ctl_fault_q[i]),
       .clr_i    (dec_timer_ctl_fault_clr[i])
