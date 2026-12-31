@@ -15,6 +15,10 @@ _start:
 #ifdef RV_USER_MODE
     csrs mstatus, t0
     wfi                         // M-mode, TW=1: must not trap.
+    // With the instruction cache and the alignment of user_wfi, the core decodes
+    // the instruction behind WFI in the next cycle.
+    li t0, 0x5f555555
+    csrw 0x7c0, t0              // mrac
     la t0, handler
     csrw mtvec, t0
     // Permit U-mode instruction fetches and the failure mailbox store.
@@ -30,9 +34,10 @@ _start:
     csrw mepc, t0
     mret
 
+.balign 8
 user_wfi:
     wfi                         // U-mode, TW=1: must trap.
-    j fail                      // Fail if WFI retires without a trap.
+    mret                        // Also illegal in U-mode, but mtval must hold WFI.
 
 machine_resume:
     la t0, fail
