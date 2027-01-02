@@ -1,0 +1,11 @@
+{
+  "is_pr": false,
+  "current_commit": "135eb08",
+  "configuration": "tests",
+  "commit_message": "Merge branch 'chipsalliance:main' into main",
+  "source_branch": "main",
+  "source_repository": "flaviens/Cores-VeeR-EL2",
+  "date": "2027-01-02 03:16",
+  "pipeline_status": "passed",
+  "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53073785150"
+}

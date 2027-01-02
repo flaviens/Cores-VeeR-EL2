@@ -1,0 +1,3392 @@
+{
+  "units": {
+    "duration": "s"
+  },
+  "jobs": {
+    "Test-TMR-Faultergeist-Campaign": {
+      "Build Yosys": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112478500",
+        "duration": 77
+      },
+      "Build Faultergeist": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112478805",
+        "duration": 88
+      },
+      "TMR synthesis": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164113210215",
+        "duration": 86401
+      }
+    },
+    "Test-TMR-Regression": {
+      "Reset reordering (axi, hello_world, all, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112478623",
+        "duration": 831
+      },
+      "Reset reordering (axi, hello_world, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112478723",
+        "duration": 712
+      },
+      "Reset reordering (axi, dhry, all, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112478738",
+        "duration": 3380
+      },
+      "Reset reordering (axi, dhry, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112478766",
+        "duration": 3967
+      },
+      "Error detection based on active core configuration (011, axi, tmr_err_detect, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479562",
+        "duration": 691
+      },
+      "Error detection based on active core configuration (001, axi, tmr_err_detect, all, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479564",
+        "duration": 748
+      },
+      "Error detection based on active core configuration (111, axi, tmr_err_detect, all, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479582",
+        "duration": 855
+      },
+      "Error detection based on active core configuration (101, axi, tmr_err_detect, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479624",
+        "duration": 864
+      },
+      "Error detection based on active core configuration (011, axi, tmr_err_detect, all, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479644",
+        "duration": 675
+      },
+      "Error detection based on active core configuration (001, axi, tmr_err_detect, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479676",
+        "duration": 661
+      },
+      "Error detection based on active core configuration (110, axi, tmr_err_detect, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479709",
+        "duration": 889
+      },
+      "Error detection based on active core configuration (101, axi, tmr_err_detect, all, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479725",
+        "duration": 757
+      },
+      "Error detection based on active core configuration (110, axi, tmr_err_detect, all, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479752",
+        "duration": 902
+      },
+      "Error detection based on active core configuration (111, axi, tmr_err_detect, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479785",
+        "duration": 880
+      },
+      "Error detection based on active core configuration (010, axi, tmr_err_detect, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479825",
+        "duration": 836
+      },
+      "Error detection based on active core configuration (010, axi, tmr_err_detect, all, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479902",
+        "duration": 921
+      },
+      "Error detection based on active core configuration (100, axi, tmr_err_detect, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479939",
+        "duration": 679
+      },
+      "Error detection based on active core configuration (100, axi, tmr_err_detect, all, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479953",
+        "duration": 763
+      },
+      "Regression tests (axi, hello_world_dccm, all, 110, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112554784",
+        "duration": 784
+      },
+      "Regression tests (axi, hello_world_dccm, all, 011, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112554802",
+        "duration": 837
+      },
+      "Regression tests (axi, hello_world_dccm, all, 110, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112554869",
+        "duration": 794
+      },
+      "Regression tests (axi, hello_world_dccm, all, 101, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112554871",
+        "duration": 786
+      },
+      "Regression tests (axi, hello_world_dccm, all, 001, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112554917",
+        "duration": 648
+      },
+      "Regression tests (axi, ecc, all, 011, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112554928",
+        "duration": 777
+      },
+      "Regression tests (axi, hello_world_dccm, all, 011, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112554938",
+        "duration": 800
+      },
+      "Regression tests (axi, hello_world_dccm, all, 101, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112554986",
+        "duration": 668
+      },
+      "Regression tests (axi, hello_world_dccm, all, 010, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555003",
+        "duration": 579
+      },
+      "Regression tests (axi, ecc, all, 101, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555009",
+        "duration": 672
+      },
+      "Regression tests (axi, hello_world_dccm, all, 001, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555026",
+        "duration": 702
+      },
+      "Regression tests (axi, ecc, all, 100, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555035",
+        "duration": 927
+      },
+      "Regression tests (axi, ecc, all, 010, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555039",
+        "duration": 685
+      },
+      "Regression tests (axi, ecc, all, 001, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555040",
+        "duration": 748
+      },
+      "Regression tests (axi, ecc, all, 011, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555050",
+        "duration": 902
+      },
+      "Regression tests (axi, ecc, all, 101, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555060",
+        "duration": 758
+      },
+      "Regression tests (axi, ecc, all, 100, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555072",
+        "duration": 771
+      },
+      "Regression tests (axi, ecc, all, 010, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555074",
+        "duration": 903
+      },
+      "Regression tests (axi, hello_world_dccm, all, 100, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555078",
+        "duration": 817
+      },
+      "Regression tests (axi, hello_world_dccm, all, 010, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555086",
+        "duration": 587
+      },
+      "Regression tests (axi, ecc, all, 110, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555091",
+        "duration": 892
+      },
+      "Regression tests (axi, hello_world_dccm, all, 100, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555095",
+        "duration": 587
+      },
+      "Regression tests (axi, ecc, all, 001, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555101",
+        "duration": 726
+      },
+      "Regression tests (axi, ecc, all, 110, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112555120",
+        "duration": 949
+      },
+      "Regression tests (axi, hello_world, all, 0, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566125",
+        "duration": 673
+      },
+      "Regression tests (axi, hello_world, all, 0, 1, +veer_upsets)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566129",
+        "duration": 549
+      },
+      "Regression tests (axi, hello_world, all, 0, 0, +veer_upsets)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566151",
+        "duration": 616
+      },
+      "Regression tests (axi, hello_world, all, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566164",
+        "duration": 658
+      },
+      "Regression tests (axi, dhry, all, 0, 0, +veer_upsets)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566181",
+        "duration": 3103
+      },
+      "Regression tests (axi, dhry, all, 0, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566183",
+        "duration": 3315
+      },
+      "Regression tests (axi, dhry, all, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566187",
+        "duration": 3222
+      },
+      "Regression tests (axi, hello_world, all, 1, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566199",
+        "duration": 609
+      },
+      "Regression tests (axi, hello_world, all, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566203",
+        "duration": 838
+      },
+      "Regression tests (axi, dhry, all, 1, 0, +veer_upsets)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566204",
+        "duration": 3467
+      },
+      "Regression tests (axi, hello_world, all, 1, 1, +veer_upsets)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566215",
+        "duration": 708
+      },
+      "Regression tests (axi, dhry, all, 0, 1, +veer_upsets)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566225",
+        "duration": 2845
+      },
+      "Regression tests (axi, tmr, all, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566229",
+        "duration": 630
+      },
+      "Regression tests (axi, tmr, all, 1, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566245",
+        "duration": 844
+      },
+      "Regression tests (axi, hello_world, all, 1, 0, +veer_upsets)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566247",
+        "duration": 632
+      },
+      "Regression tests (axi, tmr, all, 0, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566256",
+        "duration": 706
+      },
+      "Regression tests (axi, dhry, all, 1, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566266",
+        "duration": 3345
+      },
+      "Regression tests (axi, dhry, all, 1, 1, +veer_upsets)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566273",
+        "duration": 3732
+      },
+      "Regression tests (axi, dhry, all, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566276",
+        "duration": 2806
+      },
+      "Regression tests (axi, tmr, all, 1, 0, +veer_upsets)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566280",
+        "duration": 651
+      },
+      "Regression tests (axi, tmr, all, 0, 0, +veer_upsets)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566298",
+        "duration": 763
+      },
+      "Regression tests (axi, tmr, all, 0, 1, +veer_upsets)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566302",
+        "duration": 802
+      },
+      "Regression tests (axi, tmr, all, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566311",
+        "duration": 847
+      },
+      "Regression tests (axi, tmr, all, 1, 1, +veer_upsets)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566374",
+        "duration": 655
+      }
+    },
+    "Test-OpenOCD": {
+      "Run Custom OpenOCD tests (axi4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112478841",
+        "duration": 86400
+      },
+      "Run OpenOCD tests (all, axi4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479021",
+        "duration": 1807
+      },
+      "Run OpenOCD tests (all, ahb_lite)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479133",
+        "duration": 1455
+      }
+    },
+    "Test-Verification": {
+      "Verification tests (axi, test_pyuvm, all)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479022",
+        "duration": 736
+      },
+      "Verification tests (ahb, test_pyuvm, all)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479023",
+        "duration": 947
+      },
+      "Custom verification tests (axi, test_pyuvm)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479093",
+        "duration": 86401
+      },
+      "Custom verification tests (ahb, test_pyuvm)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479160",
+        "duration": 86401
+      }
+    },
+    "Test-RISCOF": {
+      "Run RISCOF tests (all)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479127",
+        "duration": 1830
+      }
+    },
+    "Test-Zephyr": {
+      "base-tests (1, zephyr_philosophers, +veer_upsets)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479706",
+        "duration": 233
+      },
+      "base-tests (0, zephyr_philosophers)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479744",
+        "duration": 154
+      },
+      "base-tests (1, zephyr_philosophers)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479818",
+        "duration": 222
+      },
+      "base-tests (0, zephyr_hello_world)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479821",
+        "duration": 161
+      },
+      "base-tests (1, zephyr_hello_world, +veer_upsets)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479822",
+        "duration": 220
+      },
+      "base-tests (1, zephyr_hello_world)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479826",
+        "duration": 202
+      },
+      "Test fault injection to recovery FSM (102, 126)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112596884",
+        "duration": 764
+      },
+      "Test fault injection to recovery FSM (26, 51)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112596888",
+        "duration": 540
+      },
+      "Test fault injection to recovery FSM (177, 201)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112596897",
+        "duration": 751
+      },
+      "Test fault injection to recovery FSM (0, 25)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112596902",
+        "duration": 800
+      },
+      "Test fault injection to recovery FSM (127, 151)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112596911",
+        "duration": 848
+      },
+      "Test fault injection to recovery FSM (227, 251)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112596934",
+        "duration": 753
+      },
+      "Test fault injection to recovery FSM (152, 176)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112596935",
+        "duration": 775
+      },
+      "Test fault injection to recovery FSM (77, 101)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112596941",
+        "duration": 700
+      },
+      "Test fault injection to recovery FSM (202, 226)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112596960",
+        "duration": 645
+      },
+      "Test fault injection to recovery FSM (52, 76)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112596996",
+        "duration": 764
+      }
+    },
+    "Test-Renode": {
+      "tests": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112479986",
+        "duration": 161
+      }
+    },
+    "Test-UVM": {
+      "UVM tests": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112480076",
+        "duration": 1252
+      }
+    },
+    "Test-Regression Cache Waypack 1 Num Ways 4": {
+      "Regression tests (axi, dhry, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112552962",
+        "duration": 482
+      },
+      "Regression tests (axi, write_unaligned, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553014",
+        "duration": 315
+      },
+      "Regression tests (axi, pmp_random, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553015",
+        "duration": 3046
+      },
+      "Regression tests (ahb, pmp_csr_sync, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553023",
+        "duration": 249
+      },
+      "Regression tests (axi, pmp_csr_sync, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553029",
+        "duration": 336
+      },
+      "Regression tests (ahb, dhry, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553037",
+        "duration": 497
+      },
+      "Regression tests (ahb, dhry, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553043",
+        "duration": 422
+      },
+      "Regression tests (axi, dhry, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553048",
+        "duration": 541
+      },
+      "Regression tests (ahb, pmp_random, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553064",
+        "duration": 3653
+      },
+      "Regression tests (axi, pmp_random, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553069",
+        "duration": 4038
+      },
+      "Regression tests (ahb, write_unaligned, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553075",
+        "duration": 354
+      },
+      "Regression tests (ahb, read_after_read, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553080",
+        "duration": 253
+      },
+      "Regression tests (ahb, pmp_csr_sync, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553081",
+        "duration": 323
+      },
+      "Regression tests (ahb, pmp_random, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553086",
+        "duration": 4570
+      },
+      "Regression tests (axi, write_unaligned, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553087",
+        "duration": 340
+      },
+      "Regression tests (axi, read_after_read, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553100",
+        "duration": 314
+      },
+      "Regression tests (axi, pmp_csr_sync, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553116",
+        "duration": 325
+      },
+      "Regression tests (ahb, read_after_read, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553128",
+        "duration": 337
+      },
+      "Regression tests (ahb, write_unaligned, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553133",
+        "duration": 353
+      },
+      "Regression tests (axi, icache_ecc, all, 0, 0, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553151",
+        "duration": 268
+      },
+      "Regression tests (axi, read_after_read, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553189",
+        "duration": 346
+      },
+      "Custom regression tests (axi, cmark_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553543",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_dccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553558",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, cmark_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553568",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553575",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553581",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, cmark_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553584",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, ecc_threshold, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553592",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553593",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, ecc_threshold, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553594",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, bitmanip, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553634",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553638",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553642",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_dccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553645",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_dccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553647",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, bitmanip, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553648",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553652",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, bitmanip, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553653",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553657",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, cmark_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553668",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553689",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553697",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553709",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, ecc_threshold, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553711",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, bitmanip, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553714",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, cmark_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553720",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, cmark_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553741",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553784",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, ecc_threshold, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553792",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, bitmanip, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553813",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, cmark_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553840",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, cmark_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553842",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, bitmanip, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553851",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553860",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, bitmanip, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553871",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, bitmanip, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553884",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_dccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112553886",
+        "duration": 86401
+      }
+    },
+    "Test-Regression Cache Waypack 0 Num Ways 2": {
+      "Regression tests (axi, pmp_random, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566798",
+        "duration": 4364
+      },
+      "Regression tests (axi, dhry, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566848",
+        "duration": 546
+      },
+      "Regression tests (ahb, pmp_random, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566897",
+        "duration": 2738
+      },
+      "Regression tests (axi, pmp_csr_sync, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566898",
+        "duration": 344
+      },
+      "Regression tests (ahb, dhry, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566905",
+        "duration": 410
+      },
+      "Regression tests (axi, write_unaligned, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566906",
+        "duration": 266
+      },
+      "Regression tests (axi, read_after_read, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566909",
+        "duration": 240
+      },
+      "Regression tests (axi, write_unaligned, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566914",
+        "duration": 326
+      },
+      "Regression tests (axi, pmp_random, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566919",
+        "duration": 4182
+      },
+      "Regression tests (axi, read_after_read, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566928",
+        "duration": 330
+      },
+      "Regression tests (ahb, read_after_read, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566943",
+        "duration": 360
+      },
+      "Regression tests (ahb, dhry, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566962",
+        "duration": 426
+      },
+      "Regression tests (ahb, write_unaligned, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566977",
+        "duration": 332
+      },
+      "Regression tests (ahb, pmp_csr_sync, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566986",
+        "duration": 348
+      },
+      "Regression tests (ahb, pmp_csr_sync, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566989",
+        "duration": 343
+      },
+      "Regression tests (axi, dhry, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566995",
+        "duration": 605
+      },
+      "Regression tests (axi, icache_ecc, all, 0, 0, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112566998",
+        "duration": 293
+      },
+      "Regression tests (ahb, write_unaligned, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567015",
+        "duration": 253
+      },
+      "Regression tests (ahb, pmp_random, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567019",
+        "duration": 3736
+      },
+      "Regression tests (ahb, read_after_read, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567082",
+        "duration": 312
+      },
+      "Regression tests (axi, pmp_csr_sync, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567223",
+        "duration": 306
+      },
+      "Custom regression tests (axi, hello_world_dccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567418",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567421",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, ecc_threshold, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567423",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_dccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567444",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567452",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_dccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567463",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, bitmanip, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567475",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567476",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, cmark_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567479",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, ecc_threshold, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567493",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567501",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, cmark_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567507",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, cmark_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567508",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, bitmanip, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567513",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567532",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_dccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567534",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567549",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, cmark_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567552",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567555",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, cmark_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567562",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567569",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567570",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567574",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, ecc_threshold, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567586",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567588",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, cmark_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567607",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, bitmanip, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567616",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, ecc_threshold, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567618",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567632",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, cmark_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567637",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, bitmanip, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567684",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, bitmanip, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567688",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, bitmanip, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567711",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, cmark_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567712",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, bitmanip, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567721",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, bitmanip, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112567755",
+        "duration": 86401
+      }
+    },
+    "Test-Regression Cache Waypack 0 Num Ways 4": {
+      "Regression tests (axi, pmp_random, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578030",
+        "duration": 5371
+      },
+      "Regression tests (axi, read_after_read, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578056",
+        "duration": 342
+      },
+      "Regression tests (ahb, write_unaligned, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578071",
+        "duration": 366
+      },
+      "Regression tests (ahb, pmp_random, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578086",
+        "duration": 4642
+      },
+      "Regression tests (axi, pmp_random, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578102",
+        "duration": 4446
+      },
+      "Regression tests (axi, pmp_csr_sync, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578103",
+        "duration": 369
+      },
+      "Regression tests (axi, dhry, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578105",
+        "duration": 580
+      },
+      "Regression tests (axi, dhry, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578108",
+        "duration": 637
+      },
+      "Regression tests (axi, write_unaligned, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578112",
+        "duration": 352
+      },
+      "Regression tests (axi, write_unaligned, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578114",
+        "duration": 322
+      },
+      "Regression tests (ahb, read_after_read, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578118",
+        "duration": 371
+      },
+      "Regression tests (axi, read_after_read, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578120",
+        "duration": 332
+      },
+      "Regression tests (ahb, write_unaligned, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578124",
+        "duration": 349
+      },
+      "Regression tests (ahb, dhry, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578134",
+        "duration": 610
+      },
+      "Regression tests (ahb, dhry, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578158",
+        "duration": 598
+      },
+      "Regression tests (ahb, read_after_read, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578163",
+        "duration": 305
+      },
+      "Regression tests (axi, pmp_csr_sync, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578169",
+        "duration": 350
+      },
+      "Regression tests (ahb, pmp_csr_sync, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578171",
+        "duration": 282
+      },
+      "Regression tests (ahb, pmp_csr_sync, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578175",
+        "duration": 253
+      },
+      "Regression tests (axi, icache_ecc, all, 0, 0, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578179",
+        "duration": 308
+      },
+      "Regression tests (ahb, pmp_random, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578186",
+        "duration": 4091
+      },
+      "Custom regression tests (axi, hello_world_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578382",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_dccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578409",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578410",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, cmark_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578437",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_dccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578448",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, cmark_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578454",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_dccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578479",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578482",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578485",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, bitmanip, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578486",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578487",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, ecc_threshold, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578493",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, cmark_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578502",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, cmark_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578507",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578511",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, cmark_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578513",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, ecc_threshold, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578517",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578521",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, ecc_threshold, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578526",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578534",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578540",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, bitmanip, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578548",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, cmark_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578551",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, cmark_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578560",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, cmark_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578567",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, bitmanip, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578569",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578573",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, bitmanip, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578578",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, bitmanip, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578580",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578591",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, bitmanip, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578608",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578635",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, ecc_threshold, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578651",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, bitmanip, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578653",
+        "duration": 86401
+      },
+      "Custom regression tests (ahb, bitmanip, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578660",
+        "duration": 86401
+      },
+      "Custom regression tests (axi, hello_world_dccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112578749",
+        "duration": 86401
+      }
+    },
+    "Test-Exceptions-Regression": {
+      "Regression exceptions tests (axi, machine_external_vec_ints, 0, all, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600389",
+        "duration": 276
+      },
+      "Regression exceptions tests (axi, nmi_pin_assertion, 0, all, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600391",
+        "duration": 331
+      },
+      "Regression exceptions tests (axi, internal_timer_ints, 0, all, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600429",
+        "duration": 341
+      },
+      "Regression exceptions tests (axi, machine_external_vec_ints, 0, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600437",
+        "duration": 277
+      },
+      "Regression exceptions tests (axi, iside_fetch_precise_bus_error, 0, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600449",
+        "duration": 274
+      },
+      "Regression exceptions tests (axi, iside_fetch_precise_bus_error, 0, all, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600468",
+        "duration": 266
+      },
+      "Custom regression exceptions tests (dbus_nonblocking_load_error, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600469",
+        "duration": 86401
+      },
+      "Custom regression exceptions tests (internal_timer_ints, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600478",
+        "duration": 86401
+      },
+      "Custom regression exceptions tests (nmi_pin_assertion, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600496",
+        "duration": 86401
+      },
+      "Custom regression exceptions tests (machine_external_vec_ints, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600505",
+        "duration": 86401
+      },
+      "Regression exceptions tests (axi, internal_timer_ints, 0, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600517",
+        "duration": 266
+      },
+      "Custom regression exceptions tests (iside_fetch_precise_bus_error, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600519",
+        "duration": 86401
+      },
+      "Custom regression exceptions tests (nmi_pin_assertion, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600520",
+        "duration": 86401
+      },
+      "Custom regression exceptions tests (dbus_nonblocking_load_error, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600537",
+        "duration": 86401
+      },
+      "Regression exceptions tests (axi, dbus_nonblocking_load_error, 0, all, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600541",
+        "duration": 276
+      },
+      "Regression exceptions tests (axi, dbus_nonblocking_load_error, 0, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600547",
+        "duration": 336
+      },
+      "Custom regression exceptions tests (machine_external_vec_ints, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600553",
+        "duration": 86401
+      },
+      "Custom regression exceptions tests (iside_fetch_precise_bus_error, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600564",
+        "duration": 86401
+      },
+      "Custom regression exceptions tests (internal_timer_ints, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600576",
+        "duration": 86401
+      },
+      "Regression exceptions tests (axi, nmi_pin_assertion, 0, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112600600",
+        "duration": 307
+      }
+    },
+    "Test-Regression Cache Waypack 1 Num Ways 2": {
+      "Regression tests (axi, dhry, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602651",
+        "duration": 451
+      },
+      "Regression tests (axi, pmp_random, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602661",
+        "duration": 4077
+      },
+      "Regression tests (axi, pmp_csr_sync, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602706",
+        "duration": 331
+      },
+      "Regression tests (axi, dhry, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602718",
+        "duration": 531
+      },
+      "Regression tests (axi, read_after_read, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602724",
+        "duration": 265
+      },
+      "Regression tests (ahb, dhry, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602732",
+        "duration": 510
+      },
+      "Regression tests (axi, write_unaligned, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602735",
+        "duration": 301
+      },
+      "Regression tests (axi, read_after_read, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602752",
+        "duration": 306
+      },
+      "Regression tests (axi, pmp_csr_sync, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602764",
+        "duration": 242
+      },
+      "Regression tests (ahb, pmp_csr_sync, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602768",
+        "duration": 339
+      },
+      "Regression tests (ahb, pmp_random, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602772",
+        "duration": 3639
+      },
+      "Regression tests (axi, write_unaligned, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602786",
+        "duration": 262
+      },
+      "Regression tests (ahb, write_unaligned, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602806",
+        "duration": 326
+      },
+      "Regression tests (ahb, read_after_read, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602816",
+        "duration": 324
+      },
+      "Regression tests (ahb, pmp_csr_sync, all, 0, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602817",
+        "duration": 271
+      },
+      "Custom regression tests (axi, hello_world_dccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602822",
+        "duration": 86404
+      },
+      "Regression tests (ahb, pmp_random, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602824",
+        "duration": 4616
+      },
+      "Custom regression tests (axi, hello_world_dccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602832",
+        "duration": 86404
+      },
+      "Regression tests (ahb, dhry, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602838",
+        "duration": 555
+      },
+      "Regression tests (axi, pmp_random, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602839",
+        "duration": 4349
+      },
+      "Regression tests (ahb, write_unaligned, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602845",
+        "duration": 265
+      },
+      "Custom regression tests (axi, hello_world_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602846",
+        "duration": 86404
+      },
+      "Custom regression tests (axi, hello_world_dccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602849",
+        "duration": 86404
+      },
+      "Custom regression tests (axi, cmark_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602887",
+        "duration": 86404
+      },
+      "Regression tests (ahb, read_after_read, all, 1, 1, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602889",
+        "duration": 279
+      },
+      "Custom regression tests (axi, cmark_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602905",
+        "duration": 86404
+      },
+      "Custom regression tests (axi, hello_world_dccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602936",
+        "duration": 86404
+      },
+      "Custom regression tests (axi, hello_world_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602938",
+        "duration": 86404
+      },
+      "Custom regression tests (axi, ecc_threshold, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602939",
+        "duration": 86404
+      },
+      "Custom regression tests (axi, hello_world_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602942",
+        "duration": 86404
+      },
+      "Regression tests (axi, icache_ecc, all, 0, 0, +test_halt)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602944",
+        "duration": 305
+      },
+      "Custom regression tests (axi, cmark_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602945",
+        "duration": 86404
+      },
+      "Custom regression tests (axi, cmark_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602948",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, cmark_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602961",
+        "duration": 86404
+      },
+      "Custom regression tests (axi, hello_world_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602964",
+        "duration": 86404
+      },
+      "Custom regression tests (axi, bitmanip, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602975",
+        "duration": 86404
+      },
+      "Custom regression tests (axi, ecc_threshold, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602986",
+        "duration": 86404
+      },
+      "Custom regression tests (axi, bitmanip, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602998",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112602999",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, cmark_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603000",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, ecc_threshold, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603009",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603010",
+        "duration": 86404
+      },
+      "Custom regression tests (axi, bitmanip, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603021",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603024",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, bitmanip, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603028",
+        "duration": 86404
+      },
+      "Custom regression tests (axi, bitmanip, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603032",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603038",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603040",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603044",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, hello_world_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603056",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, hello_world_dccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603059",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, ecc_threshold, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603071",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, cmark_iccm, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603073",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, bitmanip, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603077",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, bitmanip, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603132",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, bitmanip, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603144",
+        "duration": 86404
+      },
+      "Custom regression tests (ahb, cmark_iccm, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112603148",
+        "duration": 86404
+      }
+    },
+    "Test-DCLS-Regression": {
+      "Regression tests (DCLS + ICCM address-XOR) (axi, ecc, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112606751",
+        "duration": 328
+      },
+      "Regression tests (DCLS + ICCM address-XOR) (ahb, ecc, all, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112606835",
+        "duration": 321
+      },
+      "Custom regression tests (DCLS + ICCM address-XOR) (ahb, ecc, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112606982",
+        "duration": 86404
+      },
+      "Custom regression tests (DCLS + ICCM address-XOR) (axi, ecc, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112607081",
+        "duration": 86404
+      },
+      "Regression tests (DCLS + Regfile Read) (axi, dcls_discrepancy_latency, 0, 0, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112607112",
+        "duration": 594
+      },
+      "Regression tests (DCLS + Regfile Read) (axi, dcls_regfile_read, 1, 1, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112607126",
+        "duration": 1015
+      },
+      "Regression tests (DCLS + Regfile Read) (axi, dcls_regfile_read, 1, 0, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112607168",
+        "duration": 926
+      },
+      "Regression tests (DCLS + Regfile Read) (ahb, dcls_discrepancy_latency, 0, 0, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112607187",
+        "duration": 778
+      },
+      "Regression tests (DCLS + Regfile Read) (ahb, dcls_regfile_read, 1, 0, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112607204",
+        "duration": 1065
+      },
+      "Regression tests (DCLS + Regfile Read) (ahb, dcls_regfile_read, 1, 1, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112607321",
+        "duration": 901
+      },
+      "Custom regression tests (DCLS + Regfile Read) (axi, dcls_regfile_read, 1, 0, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112607702",
+        "duration": 86404
+      },
+      "Custom regression tests (DCLS + Regfile Read) (axi, dcls_discrepancy_latency, 0, 0, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112607728",
+        "duration": 86404
+      },
+      "Custom regression tests (DCLS + Regfile Read) (ahb, dcls_discrepancy_latency, 0, 0, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112607757",
+        "duration": 86404
+      },
+      "Custom regression tests (DCLS + Regfile Read) (ahb, dcls_regfile_read, 1, 1, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112607781",
+        "duration": 86404
+      },
+      "Custom regression tests (DCLS + Regfile Read) (axi, dcls_regfile_read, 1, 1, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112607841",
+        "duration": 86404
+      },
+      "Custom regression tests (DCLS + Regfile Read) (ahb, dcls_regfile_read, 1, 0, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608048",
+        "duration": 86404
+      },
+      "Regression tests (DCLS + DCCM write readback) (axi, dccm_wr_readback_fault_dmi, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608254",
+        "duration": 314
+      },
+      "Regression tests (DCLS + DCCM write readback) (axi, dccm_wr_readback_random, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608258",
+        "duration": 418
+      },
+      "Regression tests (DCLS + DCCM write readback) (axi, dccm_wr_readback, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608274",
+        "duration": 411
+      },
+      "Regression tests (DCLS + DCCM write readback) (axi, dccm_wr_readback_fuzz, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608278",
+        "duration": 875
+      },
+      "Regression tests (DCLS + DCCM write readback) (ahb, dccm_wr_readback_hazards, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608286",
+        "duration": 406
+      },
+      "Regression tests (DCLS + DCCM write readback) (axi, dccm_wr_readback_hazards, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608291",
+        "duration": 435
+      },
+      "Regression tests (DCLS + DCCM write readback) (axi, dccm_wr_readback_sys_integ, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608304",
+        "duration": 343
+      },
+      "Regression tests (DCLS + DCCM write readback) (axi, hello_world_dccm, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608314",
+        "duration": 308
+      },
+      "Regression tests (DCLS + DCCM write readback) (ahb, dccm_wr_readback_fuzz, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608320",
+        "duration": 894
+      },
+      "Regression tests (DCLS + DCCM write readback) (ahb, dccm_wr_readback_sys_integ, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608328",
+        "duration": 358
+      },
+      "Regression tests (DCLS + DCCM write readback) (ahb, dccm_wr_readback_random, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608332",
+        "duration": 487
+      },
+      "Regression tests (DCLS + DCCM write readback) (ahb, dccm_wr_readback, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608343",
+        "duration": 319
+      },
+      "Regression tests (DCLS + DCCM write readback) (ahb, ecc, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608371",
+        "duration": 429
+      },
+      "Regression tests (DCLS + DCCM write readback) (ahb, dccm_wr_readback_fault_dmi, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608376",
+        "duration": 437
+      },
+      "Regression tests (DCLS + DCCM write readback) (axi, ecc, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608396",
+        "duration": 400
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (axi, dccm_wr_readback_random, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608511",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (axi, dccm_wr_readback_sys_integ, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608522",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (axi, dccm_wr_readback, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608558",
+        "duration": 86405
+      },
+      "Regression tests (DCLS + DCCM write readback) (ahb, hello_world_dccm, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608565",
+        "duration": 409
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (axi, dccm_wr_readback_fault_dmi, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608572",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (ahb, dccm_wr_readback_sys_integ, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608575",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (ahb, dccm_wr_readback_random, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608587",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (axi, dccm_wr_readback_hazards, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608588",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (axi, hello_world_dccm, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608591",
+        "duration": 86405
+      },
+      "DCLS MUBI Regression (axi, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, all, 1, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608602",
+        "duration": 433
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (ahb, dccm_wr_readback_fault_dmi, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608608",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (axi, dccm_wr_readback_fuzz, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608610",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (ahb, hello_world_dccm, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608655",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (ahb, dccm_wr_readback, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608658",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (ahb, dccm_wr_readback_fuzz, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608664",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (axi, ecc, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608669",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (ahb, ecc, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608710",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + DCCM write readback) (ahb, dccm_wr_readback_hazards, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608720",
+        "duration": 86405
+      },
+      "DCLS MUBI Regression (axi, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, all, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608724",
+        "duration": 524
+      },
+      "DCLS MUBI Regression (axi, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, all, 1, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608736",
+        "duration": 417
+      },
+      "DCLS MUBI Regression (ahb, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, all, 1, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608741",
+        "duration": 402
+      },
+      "DCLS MUBI Regression (ahb, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, all, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608762",
+        "duration": 479
+      },
+      "DCLS MUBI Regression (axi, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, all, 1, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608765",
+        "duration": 361
+      },
+      "DCLS MUBI Regression (axi, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, all, 1, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608768",
+        "duration": 558
+      },
+      "DCLS MUBI Regression (axi, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, all, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608773",
+        "duration": 418
+      },
+      "DCLS MUBI Regression (ahb, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, all, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608780",
+        "duration": 418
+      },
+      "DCLS MUBI Regression (axi, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, all, 1, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608783",
+        "duration": 381
+      },
+      "DCLS MUBI Regression (axi, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, all, 1, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608805",
+        "duration": 377
+      },
+      "DCLS MUBI Regression (axi, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, all, 1, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608815",
+        "duration": 398
+      },
+      "DCLS MUBI Regression (ahb, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, all, 1, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608818",
+        "duration": 505
+      },
+      "DCLS MUBI Regression (ahb, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, all, 1, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608844",
+        "duration": 480
+      },
+      "DCLS MUBI Regression (axi, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, all, 1, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608846",
+        "duration": 501
+      },
+      "DCLS MUBI Regression (ahb, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, all, 1, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608858",
+        "duration": 372
+      },
+      "DCLS MUBI Regression (ahb, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, all, 1, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608860",
+        "duration": 516
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, all, 1, 1, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608868",
+        "duration": 465
+      },
+      "DCLS MUBI Regression (ahb, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, all, 1, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608909",
+        "duration": 507
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, all, 1, 2, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608939",
+        "duration": 390
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, all, 1, 0, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608941",
+        "duration": 478
+      },
+      "DCLS MUBI Regression (ahb, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, all, 1, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608950",
+        "duration": 405
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, all, 1, 1, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608965",
+        "duration": 454
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, all, 1, 0, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608968",
+        "duration": 424
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, all, 1, 0, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608989",
+        "duration": 365
+      },
+      "DCLS MUBI Regression (ahb, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, all, 1, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608990",
+        "duration": 527
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, all, 1, 4, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112608997",
+        "duration": 454
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, all, 1, 4, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609004",
+        "duration": 468
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, all, 1, 2, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609014",
+        "duration": 329
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, all, 1, 3, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609027",
+        "duration": 466
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, all, 1, 3, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609058",
+        "duration": 418
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, all, 1, 1, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609087",
+        "duration": 401
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, all, 1, 2, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609110",
+        "duration": 400
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, all, 1, 3, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609127",
+        "duration": 481
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, all, 1, 2, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609130",
+        "duration": 357
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, all, 1, 1, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609137",
+        "duration": 337
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, all, 1, 4, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609147",
+        "duration": 359
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, all, 1, 3, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609179",
+        "duration": 402
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, all, 1, 4, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609233",
+        "duration": 365
+      },
+      "Regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, all, 1, 0, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609407",
+        "duration": 382
+      },
+      "Custom DCLS MUBI Regression (axi, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609757",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (axi, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, 1, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609763",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (axi, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609771",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (axi, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, 1, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609784",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (axi, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609791",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (axi, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, 1, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609830",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (axi, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, 1, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609844",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (axi, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609947",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (axi, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, 1, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112609948",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, 1, 0, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610021",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (ahb, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, 1, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610022",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (ahb, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, 1, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610028",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (ahb, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610069",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (ahb, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, 1, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610070",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (ahb, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, 1, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610073",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, 1, 2, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610113",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (ahb, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, 1, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610136",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (ahb, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610156",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (axi, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, 1, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610185",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, 1, 0, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610189",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (ahb, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, 1, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610232",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, 1, 1, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610246",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (ahb, 32, 0xFFFFFFFE, 0x00000001, dcls_mubi_sweep, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610248",
+        "duration": 86405
+      },
+      "Custom DCLS MUBI Regression (ahb, 16, 0x5555, 0xAAAA, dcls_mubi_sweep, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610259",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, 1, 2, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610265",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, 1, 4, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610311",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, 1, 1, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610317",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, 1, 3, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610319",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, 1, 3, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610324",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, 1, 0, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610347",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, 1, 1, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610372",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, 1, 3, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610436",
+        "duration": 86405
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_infection, all, 1, 0, 0, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610440",
+        "duration": 508
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (axi, ecc_threshold, 1, 4, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610444",
+        "duration": 86405
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_infection, all, 1, 0, 1, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610465",
+        "duration": 445
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, 1, 4, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610470",
+        "duration": 86405
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_infection, all, 1, 0, 1, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610471",
+        "duration": 373
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, 1, 4, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610478",
+        "duration": 86405
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, all, 1, 0, 0, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610479",
+        "duration": 466
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, 1, 2, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610504",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, 1, 0, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610509",
+        "duration": 86405
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_infection, all, 1, 1, 0, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610518",
+        "duration": 430
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, 1, 1, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610523",
+        "duration": 86405
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_infection, all, 1, 0, 0, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610532",
+        "duration": 396
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, all, 1, 0, 1, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610544",
+        "duration": 470
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, 1, 2, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610546",
+        "duration": 86405
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_infection, all, 1, 1, 1, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610552",
+        "duration": 388
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, all, 1, 1, 1, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610554",
+        "duration": 453
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_infection, all, 1, 1, 0, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610562",
+        "duration": 361
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, all, 1, 0, 1, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610565",
+        "duration": 502
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, all, 1, 0, 0, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610568",
+        "duration": 384
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_infection, all, 1, 1, 1, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610596",
+        "duration": 423
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, all, 1, 1, 1, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610609",
+        "duration": 413
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, all, 1, 1, 0, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610628",
+        "duration": 364
+      },
+      "Regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, all, 1, 1, 0, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610629",
+        "duration": 371
+      },
+      "Custom regression tests (DCLS + ICache ECC/Parity) (ahb, ecc_threshold, 1, 3, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610641",
+        "duration": 86405
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, all, 1, 0, 1, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610661",
+        "duration": 426
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, all, 1, 0, 0, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610666",
+        "duration": 493
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, all, 1, 0, 0, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610670",
+        "duration": 457
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, all, 1, 0, 1, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610709",
+        "duration": 521
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, all, 1, 1, 0, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610710",
+        "duration": 498
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, all, 1, 1, 0, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610717",
+        "duration": 500
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, all, 1, 0, 1, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610735",
+        "duration": 504
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, all, 1, 1, 1, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610737",
+        "duration": 530
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, all, 1, 0, 0, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610743",
+        "duration": 462
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, all, 1, 1, 0, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610773",
+        "duration": 405
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, all, 1, 1, 1, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610781",
+        "duration": 533
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, all, 1, 1, 1, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610798",
+        "duration": 429
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, all, 1, 0, 1, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610835",
+        "duration": 351
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, all, 1, 1, 1, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610861",
+        "duration": 512
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_infection, 1, 0, 0, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610865",
+        "duration": 86405
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, all, 1, 0, 0, 3, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610912",
+        "duration": 425
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_infection, 1, 1, 1, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610915",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_infection, 1, 0, 1, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610924",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_infection, 1, 0, 0, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610930",
+        "duration": 86405
+      },
+      "Regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, all, 1, 1, 0, 3, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610952",
+        "duration": 520
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, 1, 0, 0, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610958",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_infection, 1, 1, 0, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610962",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_infection, 1, 1, 0, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610977",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, 1, 1, 1, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610982",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, 1, 0, 1, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610994",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_infection, 1, 1, 1, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112610998",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, 1, 0, 0, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611040",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, 1, 1, 0, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611046",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, 1, 1, 0, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611079",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, 1, 0, 1, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611081",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, 1, 1, 0, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611103",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, 1, 1, 1, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611104",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, 1, 1, 0, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611108",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, 1, 0, 0, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611117",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, 1, 0, 0, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611120",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, 1, 0, 1, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611127",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, 1, 1, 1, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611130",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, 1, 1, 0, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611132",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_dcls_boundary, 1, 1, 1, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611149",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, 1, 0, 1, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611150",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_infection, 1, 0, 1, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611186",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, 1, 0, 0, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611192",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, 1, 0, 1, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611195",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, 1, 0, 0, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611202",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, 1, 1, 1, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611219",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, 1, 1, 1, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611254",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (ahb, icache_dcls_boundary, 1, 1, 0, 3, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611256",
+        "duration": 86405
+      },
+      "Custom regression tests (DCLS + ICache address-XOR) (axi, icache_infection, 1, 0, 1, 3, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611525",
+        "duration": 86405
+      },
+      "Regression tests (axi, hello_world, all, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611653",
+        "duration": 325
+      },
+      "Regression tests (axi, hello_world, all, 1, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611662",
+        "duration": 310
+      },
+      "Regression tests (axi, hello_world, all, 1, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611683",
+        "duration": 394
+      },
+      "Regression tests (axi, dcls_debug, all, 0, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611695",
+        "duration": 318
+      },
+      "Regression tests (axi, hello_world, all, 0, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611697",
+        "duration": 409
+      },
+      "Regression tests (axi, dcls_debug, all, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611706",
+        "duration": 473
+      },
+      "Regression tests (axi, hello_world, all, 1, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611715",
+        "duration": 427
+      },
+      "Regression tests (axi, hello_world, all, 1, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611716",
+        "duration": 310
+      },
+      "Regression tests (axi, hello_world, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611733",
+        "duration": 404
+      },
+      "Regression tests (axi, hello_world, all, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611737",
+        "duration": 326
+      },
+      "Regression tests (axi, hello_world, all, 0, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611753",
+        "duration": 412
+      },
+      "Regression tests (axi, dcls_debug, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611759",
+        "duration": 420
+      },
+      "Regression tests (axi, dcls_debug, all, 0, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611761",
+        "duration": 315
+      },
+      "Regression tests (axi, dcls_debug, all, 0, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611781",
+        "duration": 310
+      },
+      "Regression tests (axi, hello_world, all, 0, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611804",
+        "duration": 301
+      },
+      "Regression tests (axi, dcls_debug, all, 1, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611849",
+        "duration": 391
+      },
+      "Regression tests (axi, dcls_debug, all, 1, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611850",
+        "duration": 329
+      },
+      "Regression tests (axi, dcls_error_ctrl, all, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611874",
+        "duration": 411
+      },
+      "Regression tests (axi, dcls_error_ctrl, all, 1, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611875",
+        "duration": 365
+      },
+      "Regression tests (axi, dcls_error_ctrl, all, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611876",
+        "duration": 385
+      },
+      "Regression tests (axi, dcls_debug, all, 1, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611877",
+        "duration": 452
+      },
+      "Regression tests (axi, dcls_debug, all, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611879",
+        "duration": 334
+      },
+      "Regression tests (axi, dcls_error_ctrl, all, 0, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611887",
+        "duration": 428
+      },
+      "Regression tests (axi, dcls_error_ctrl, all, 0, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611896",
+        "duration": 414
+      },
+      "Regression tests (axi, dcls_error_ctrl, all, 1, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611921",
+        "duration": 458
+      },
+      "Regression tests (axi, dcls_debug, all, 1, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611929",
+        "duration": 410
+      },
+      "Regression tests (axi, dcls_error_ctrl, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611930",
+        "duration": 437
+      },
+      "Regression tests (axi, dcls_error_ctrl, all, 1, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611937",
+        "duration": 372
+      },
+      "Regression tests (ahb, hello_world, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611947",
+        "duration": 409
+      },
+      "Regression tests (axi, dcls_error_ctrl, all, 1, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611950",
+        "duration": 483
+      },
+      "Regression tests (ahb, hello_world, all, 0, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611958",
+        "duration": 410
+      },
+      "Regression tests (ahb, hello_world, all, 0, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112611994",
+        "duration": 414
+      },
+      "Regression tests (ahb, hello_world, all, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612006",
+        "duration": 329
+      },
+      "Regression tests (axi, dcls_error_ctrl, all, 0, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612008",
+        "duration": 402
+      },
+      "Regression tests (ahb, hello_world, all, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612030",
+        "duration": 411
+      },
+      "Regression tests (ahb, hello_world, all, 1, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612048",
+        "duration": 311
+      },
+      "Regression tests (ahb, dcls_debug, all, 1, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612095",
+        "duration": 406
+      },
+      "Regression tests (ahb, dcls_debug, all, 0, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612109",
+        "duration": 435
+      },
+      "Regression tests (ahb, hello_world, all, 0, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612111",
+        "duration": 397
+      },
+      "Regression tests (ahb, dcls_debug, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612114",
+        "duration": 339
+      },
+      "Regression tests (ahb, dcls_debug, all, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612115",
+        "duration": 420
+      },
+      "Regression tests (ahb, dcls_debug, all, 0, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612125",
+        "duration": 399
+      },
+      "Regression tests (ahb, hello_world, all, 1, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612134",
+        "duration": 377
+      },
+      "Regression tests (ahb, hello_world, all, 1, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612149",
+        "duration": 397
+      },
+      "Regression tests (ahb, dcls_error_ctrl, all, 0, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612155",
+        "duration": 456
+      },
+      "Regression tests (ahb, dcls_debug, all, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612183",
+        "duration": 407
+      },
+      "Regression tests (ahb, dcls_debug, all, 1, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612201",
+        "duration": 481
+      },
+      "Regression tests (ahb, dcls_debug, all, 0, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612212",
+        "duration": 382
+      },
+      "Regression tests (ahb, dcls_error_ctrl, all, 0, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612215",
+        "duration": 463
+      },
+      "Regression tests (ahb, hello_world, all, 1, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612226",
+        "duration": 323
+      },
+      "Regression tests (ahb, dcls_debug, all, 1, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612245",
+        "duration": 330
+      },
+      "Regression tests (ahb, dcls_error_ctrl, all, 1, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612260",
+        "duration": 489
+      },
+      "Regression tests (ahb, dcls_error_ctrl, all, 1, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612271",
+        "duration": 382
+      },
+      "Regression tests (ahb, dcls_debug, all, 1, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612299",
+        "duration": 449
+      },
+      "Regression tests (ahb, dcls_error_ctrl, all, 0, 3)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612301",
+        "duration": 466
+      },
+      "Regression tests (ahb, dcls_error_ctrl, all, 0, 0)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612304",
+        "duration": 359
+      },
+      "Regression tests (ahb, dcls_error_ctrl, all, 1, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612327",
+        "duration": 493
+      },
+      "Regression tests (hello_world_iccm, axi, all, 0, 2, +test_lsu_clk_ratio)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612351",
+        "duration": 348
+      },
+      "Regression tests (ahb, dcls_error_ctrl, all, 0, 2)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612358",
+        "duration": 341
+      },
+      "Regression tests (ahb, dcls_error_ctrl, all, 1, 4)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612373",
+        "duration": 337
+      },
+      "Custom regression tests (axi, hello_world, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612394",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, hello_world, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612404",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, hello_world, 0, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612444",
+        "duration": 86406
+      },
+      "Regression tests (ahb, dcls_error_ctrl, all, 1, 1)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612461",
+        "duration": 351
+      },
+      "Custom regression tests (axi, hello_world, 0, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612478",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, hello_world, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612513",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, hello_world, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612598",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, hello_world, 1, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612605",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_debug, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612607",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, hello_world, 1, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612610",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_debug, 0, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612642",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_debug, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612647",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, hello_world, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612648",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, hello_world, 1, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612649",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_debug, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612660",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_debug, 0, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612668",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_debug, 1, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612697",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_debug, 1, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612705",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_error_ctrl, 1, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612711",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_debug, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612722",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_error_ctrl, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612735",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_debug, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612739",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_error_ctrl, 0, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612742",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_debug, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612748",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_error_ctrl, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612750",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_error_ctrl, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612755",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, hello_world, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612764",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, hello_world, 0, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612769",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_debug, 1, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612787",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, hello_world, 0, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612796",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, hello_world, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612799",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_error_ctrl, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612800",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, hello_world, 1, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612802",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_error_ctrl, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612805",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_error_ctrl, 1, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612809",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_error_ctrl, 0, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612812",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, hello_world, 1, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612813",
+        "duration": 86406
+      },
+      "Custom regression tests (axi, dcls_error_ctrl, 1, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612819",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_debug, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612827",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, hello_world, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612829",
+        "duration": 86405
+      },
+      "Custom regression tests (ahb, dcls_debug, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612834",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_debug, 0, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612835",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, hello_world, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612850",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_debug, 1, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612878",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_debug, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612879",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_debug, 0, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612886",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_error_ctrl, 0, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612895",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_error_ctrl, 0, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612904",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_debug, 1, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612906",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_debug, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612925",
+        "duration": 86405
+      },
+      "Custom regression tests (ahb, dcls_error_ctrl, 0, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612935",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, hello_world, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612936",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_error_ctrl, 1, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612939",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_error_ctrl, 0, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612945",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_error_ctrl, 1, 0)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612952",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_debug, 1, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612967",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_error_ctrl, 1, 1)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612973",
+        "duration": 86406
+      },
+      "Custom regression tests (hello_world_iccm, axi, 0, 2, +test_lsu_clk_ratio)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612991",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_error_ctrl, 0, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612992",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_error_ctrl, 1, 3)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112612996",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, dcls_error_ctrl, 1, 4)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112613040",
+        "duration": 86406
+      },
+      "Custom regression tests (ahb, hello_world, 1, 2)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112613070",
+        "duration": 86406
+      }
+    },
+    "Test-Microarchitectural": {
+      "Run custom TMR Microarchitectural tests (tmr_voter:tmr_voter)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112656705",
+        "duration": 86401
+      },
+      "Run custom TMR Microarchitectural tests (tmr_dccm:tmr_dccm)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112656711",
+        "duration": 86401
+      },
+      "TMR microarchitectural tests (tmr_exec:tmr_exec)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112656721",
+        "duration": 234
+      },
+      "Run custom Microarchitectural tests (block/dec)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112656725",
+        "duration": 86401
+      },
+      "TMR microarchitectural tests (tmr_dccm:tmr_dccm)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112656732",
+        "duration": 247
+      },
+      "TMR microarchitectural tests (tmr_voter:tmr_voter)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112656735",
+        "duration": 251
+      },
+      "Run custom Microarchitectural tests (block/dec_tlu_ctl)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112656784",
+        "duration": 86401
+      },
+      "Run custom TMR Microarchitectural tests (tmr_exec:tmr_exec)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112656789",
+        "duration": 86401
+      },
+      "Microarchitectural tests (block/dma)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112656823",
+        "duration": 368
+      },
+      "Microarchitectural tests (block/dec_tlu_ctl)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112656869",
+        "duration": 444
+      },
+      "Microarchitectural tests (block/dec)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112656898",
+        "duration": 506
+      },
+      "Run custom Microarchitectural tests (block/ifu_mem_ctl)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112656960",
+        "duration": 86401
+      },
+      "Microarchitectural tests (block/ifu_mem_ctl)": {
+        "status": "passed",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112657099",
+        "duration": 280
+      },
+      "Run custom Microarchitectural tests (block/dma)": {
+        "status": "canceled",
+        "url": "https://github.com/flaviens/Cores-VeeR-EL2/actions/runs/53002595033/job/164112657255",
+        "duration": 86401
+      }
+    }
+  }
+}
